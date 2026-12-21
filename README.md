@@ -16,6 +16,19 @@ Créateur de **Noor Phonetic Quran**, 80 000+ utilisateurs
 
 ---
 
+### Statistiques GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=othmenbahriyo&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&count_private=true" alt="Statistiques GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=othmenbahriyo&layout=compact&theme=dark&hide_border=true&bg_color=0D1117" alt="Langages les plus utilisés" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=othmenbahriyo&theme=dark&hide_border=true&background=0D1117" alt="Streak GitHub" />
+
+</div>
+
+---
+
 ### À propos
 
 Ingénieur Front-End avec plus de 6 ans d'expérience, je conçois, teste et publie des applications mobiles et web en **Flutter** et **React Native** — de l'architecture (Clean Architecture, Bloc, Riverpod, GetX) jusqu'au déploiement CI/CD sur les stores.
@@ -65,17 +78,6 @@ Flutter · GetX · SQLCipher · Firebase (Analytics, Crashlytics, Remote Config)
 | Consultant Front-end Flutter / React / React Native / Expo | Devoteam — client Engie (Vianeo) | 09/2023 – 03/2025 |
 | Lead développement mobile | Zeta-Box, Sousse | 01/2022 – 09/2023 |
 | Ingénieur mobile full-stack | ASM, Sfax | 07/2020 – 01/2022 |
-
-### Statistiques GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=othmenbahriyo&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&count_private=true" alt="Statistiques GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=othmenbahriyo&layout=compact&theme=dark&hide_border=true&bg_color=0D1117" alt="Langages les plus utilisés" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=othmenbahriyo&theme=dark&hide_border=true&background=0D1117" alt="Streak GitHub" />
-
-</div>
 
 ---
 
