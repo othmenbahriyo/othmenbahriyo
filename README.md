@@ -66,6 +66,17 @@ Flutter · GetX · SQLCipher · Firebase (Analytics, Crashlytics, Remote Config)
 | Lead développement mobile | Zeta-Box, Sousse | 01/2022 – 09/2023 |
 | Ingénieur mobile full-stack | ASM, Sfax | 07/2020 – 01/2022 |
 
+### Statistiques GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=othmenbahriyo&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&count_private=true" alt="Statistiques GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=othmenbahriyo&layout=compact&theme=dark&hide_border=true&bg_color=0D1117" alt="Langages les plus utilisés" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=othmenbahriyo&theme=dark&hide_border=true&background=0D1117" alt="Streak GitHub" />
+
+</div>
+
 ---
 
 <div align="center">
